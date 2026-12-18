@@ -3,7 +3,7 @@
 Landing page promocional de **Siafu**, la herramienta de pruebas de carga por terminal configurada con YAML y escrita en Go.
 
 - Página publicada: `index.html`
-- Versión de Siafu: v0.5.1
+- Versión de Siafu: v0.5.2
 - Repositorio del proyecto: <https://github.com/gac982/siafu>
 - English: [README.en.md](README.en.md)
 
