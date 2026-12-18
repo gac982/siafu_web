@@ -3,7 +3,7 @@
 Promotional landing page for **Siafu**, the terminal-based load-testing tool configured with YAML and written in Go.
 
 - Published page: `index.html`
-- Siafu version: v0.5.1
+- Siafu version: v0.5.2
 - Project repository: <https://github.com/gac982/siafu>
 - Español: [README.md](README.md)
 
